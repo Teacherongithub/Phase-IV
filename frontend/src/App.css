@@ -1,0 +1,102 @@
+/* Base Layout */
+.App {
+  background-color: #212529;
+  /* Darker background for modern look */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Chat Container */
+.chat-window {
+  width: 90%;
+  max-width: 500px;
+  height: 600px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+/* Header */
+.App-header {
+  background-color: #282c34;
+  padding: 15px;
+  color: #61dafb;
+  /* React Blue */
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-bottom: 2px solid #61dafb;
+}
+
+/* Message Area */
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #f8f9fa;
+}
+
+/* Bubbles */
+.msg {
+  padding: 10px 15px;
+  border-radius: 18px;
+  max-width: 80%;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.user {
+  align-self: flex-end;
+  background: #007bff;
+  color: white;
+  border-bottom-right-radius: 2px;
+}
+
+.bot {
+  align-self: flex-start;
+  background: #e9e9eb;
+  color: #333;
+  border-bottom-left-radius: 2px;
+}
+
+/* Input Form */
+.input-box {
+  display: flex;
+  padding: 15px;
+  background: white;
+  border-top: 1px solid #dee2e6;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid #ced4da;
+  border-radius: 20px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.input-box button {
+  margin-left: 10px;
+  padding: 8px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.input-box button:hover {
+  background: #0056b3;
+}

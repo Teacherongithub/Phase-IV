@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+
+# Next.js / React build
+.next
+dist
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Git
+.git
+.gitignore
+
+# IDE / OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose.yml

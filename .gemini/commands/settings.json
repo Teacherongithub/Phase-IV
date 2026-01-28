@@ -1,0 +1,16 @@
+{
+    "tools": {
+        "shell": {
+            "enableInteractiveShell": true
+        },
+        "core": [
+            "run_shell_command",
+            "run_shell_command(docker)",
+            "run_shell_command(kubectl)",
+            "run_shell_command(minikube)",
+            "run_shell_command(helm)",
+            "run_shell_command(kagent)"
+        ]
+    },
+    "autoAccept": true
+}
